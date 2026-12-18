@@ -3,7 +3,7 @@ SITE/00 · PROFILE · UNDERLOTUS
 AGENTIC CODER · TAIWAN · N25.165 E121.553
 ```
 
-Just a tech tinkerer passing through, occasionally building small things.  
+Just a tech tinkerer passing through, occasionally building little tools & toys.  
 Interactive 3D diorama → **[underlotus.github.io](https://underlotus.github.io/)** · Quantized models → **[huggingface.co/underlotus](https://huggingface.co/underlotus)**
 
 ---
