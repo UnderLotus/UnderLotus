@@ -25,5 +25,6 @@ Interactive 3D diorama → **[underlotus.github.io](https://underlotus.github.io
 | `PRJ-002` | [reverse1999-code-bot](https://github.com/UnderLotus/reverse1999-code-bot) | Redemption code monitor & Bluesky publisher | Python · Docker |
 | `PRJ-003` | [r1999-timekeeper-fleet](https://github.com/UnderLotus/r1999-timekeeper-fleet) | Team & psychube configuration organizer | TypeScript · React |
 | `PRJ-004` | [Placeprint](https://github.com/UnderLotus/Placeprint) | Shareable location photo cards from Google Maps links | TypeScript · Vite |
-| `PRJ-005` | [r1999-rubbing](https://github.com/UnderLotus/r1999-rubbing) | Screenshot recognizer & share-link importer | TypeScript |
+| `PRJ-005` | [r1999-rubbing](https://github.com/UnderLotus/r1999-rubbing) | Screenshot recognizer & share-link importer | TypeScript · ONNX |
 | `PRJ-006` | [endfield-aic](https://github.com/UnderLotus/endfield-aic) | Daily check-in & gift-code daemon for *Arknights: Endfield* | Go · Docker |
+| `PRJ-007` | [RabbitPot](https://github.com/UnderLotus/RabbitPot) | Passive multi-decoy LAN honeypot with Discord/Telegram alerts | Go · Docker |
