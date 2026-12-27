@@ -13,6 +13,13 @@ Interactive 3D diorama → **[underlotus.github.io](https://underlotus.github.io
     <img alt="oMLX Contributor" src="assets/omlx-contributor-light.svg" height="28" />
   </picture>
 </a>
+<a href="https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+author%3AUnderLotus+is%3Amerged">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/homebrew-contributor-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/homebrew-contributor-light.svg" />
+    <img alt="Homebrew Contributor" src="assets/homebrew-contributor-light.svg" height="28" />
+  </picture>
+</a>
 
 ---
 
@@ -28,3 +35,4 @@ Interactive 3D diorama → **[underlotus.github.io](https://underlotus.github.io
 | `PRJ-005` | [r1999-rubbing](https://github.com/UnderLotus/r1999-rubbing) | Screenshot recognizer & share-link importer | TypeScript · ONNX |
 | `PRJ-006` | [endfield-aic](https://github.com/UnderLotus/endfield-aic) | Daily check-in & gift-code daemon for *Arknights: Endfield* | Go · Docker |
 | `PRJ-007` | [RabbitPot](https://github.com/UnderLotus/RabbitPot) | Passive multi-decoy LAN honeypot with Discord/Telegram alerts | Go · Docker |
+| `PRJ-008` | [bloodkey-rp2350](https://github.com/UnderLotus/bloodkey-rp2350) | Experimental FIDO2/CTAP2 USB key firmware for RP2350 | Blood · C · RISC-V |
