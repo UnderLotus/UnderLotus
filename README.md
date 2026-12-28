@@ -6,20 +6,7 @@ AGENTIC CODER · TAIWAN · N25.165 E121.553
 Just a tech tinkerer passing through, occasionally building little tools & toys.  
 Interactive 3D diorama → **[underlotus.github.io](https://underlotus.github.io/)** · Quantized models → **[huggingface.co/underlotus](https://huggingface.co/underlotus)**
 
-<a href="https://github.com/jundot/omlx/pulls?q=is%3Apr+author%3AUnderLotus+is%3Amerged">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/omlx-contributor-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/omlx-contributor-light.svg" />
-    <img alt="oMLX Contributor" src="assets/omlx-contributor-light.svg" height="28" />
-  </picture>
-</a>
-<a href="https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+author%3AUnderLotus+is%3Amerged">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/homebrew-contributor-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/homebrew-contributor-light.svg" />
-    <img alt="Homebrew Contributor" src="assets/homebrew-contributor-light.svg" height="28" />
-  </picture>
-</a>
+<a href="https://github.com/jundot/omlx/pulls?q=is%3Apr+author%3AUnderLotus+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/omlx-contributor-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/omlx-contributor-light.svg" /><img alt="oMLX Contributor" src="assets/omlx-contributor-light.svg" height="28" /></picture></a> <a href="https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+author%3AUnderLotus+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/homebrew-contributor-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/homebrew-contributor-light.svg" /><img alt="Homebrew Contributor" src="assets/homebrew-contributor-light.svg" height="28" /></picture></a>
 
 ---
 
